@@ -1,5 +1,5 @@
 {
-  "Enugu": ["Abi", "Enugu", "Benue", "Ebonyi"],
+  "Enugu": ["Abia", "Enugu", "Benue", "Ebonyi"],
   "Kano": ["Adamawa", "Borno", "Gombe", "Jigawa", "Kano", "Katsina", "Kebbi", "Sokoto", "Yobe", "Zamfara"],
   "Lagos": ["Lagos", "Ogun"],
   "Abuja": ["Bauchi", "Kaduna", "Kogi", "Niger", "Plateau", "Taraba", "FCT-Abuja", "Nassarawa"],
@@ -7,4 +7,5 @@
   "Ibadan": ["Edo", "Ekiti", "Kwara", "Ondo", "Osun", "Oyo"],
   "PHC": ["Akwa Ibom", "Bayelsa", "Cross River", "Rivers"],
   "National": ["Enugu", "Kano", "Lagos", "Abuja", "Asaba", "Ibadan", "PHC"]
+
 }
